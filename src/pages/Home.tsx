@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { ChevronDown, Clock } from 'lucide-react';
+import { ChevronDown, Clock, Image as ImageIcon } from 'lucide-react';
 import { Page } from '@/components/Page';
 import { arrivalIcons } from '@/components/icons';
 import { CallButton, DoctorCard, Heading, Img, MoreLink, ServiceCard } from '@/components/ui';
@@ -25,15 +25,13 @@ function Hero() {
           </div>
         </div>
         <div className="relative">
-          <Img
-            eager
-            photo={photos.building}
-            w={2700}
-            h={1800}
-            sizes="(min-width:1024px) 580px, 92vw"
-            alt="The clinic's white building with its logo beside the entrance"
-            className="photo aspect-[3/2] shadow-lift"
-          />
+          {/* Placeholder: swap for <Img eager photo={photos.building} ... /> or a new photo. */}
+          <div className="flex aspect-[3/2] w-full flex-col items-center justify-center gap-3 rounded-[2rem] bg-primary-100 text-primary-700 shadow-lift">
+            <span className="flex h-20 w-20 items-center justify-center rounded-full bg-white">
+              <ImageIcon className="h-9 w-9" strokeWidth={1.5} aria-hidden="true" />
+            </span>
+            <span className="text-sm font-medium">Photo to be added</span>
+          </div>
           {/* Left on small screens, clear of the floating buttons. */}
           <p className="absolute -bottom-5 left-5 flex lg:left-auto lg:right-5 items-center gap-2.5 rounded-2xl bg-white px-5 py-3.5 font-semibold text-primary-900 shadow-lift">
             <Clock className="h-5 w-5 text-primary-500" aria-hidden="true" /> {clinic.hours}
