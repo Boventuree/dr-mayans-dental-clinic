@@ -1,0 +1,5 @@
+node_modules
+dist
+.claude
+# Full-size originals stay on this computer
+assets/reference-photos
